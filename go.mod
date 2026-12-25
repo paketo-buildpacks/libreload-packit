@@ -3,7 +3,7 @@ module github.com/paketo-buildpacks/libreload-packit
 go 1.27.4
 
 require (
-	github.com/onsi/gomega v1.47.1
+	github.com/onsi/gomega v1.47.2
 	github.com/paketo-buildpacks/packit/v2 v2.26.0
 	github.com/sclevine/spec v1.4.0
 )
